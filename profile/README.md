@@ -4,9 +4,9 @@
 
 **Make sure what’s yours stays yours.**
 
-The assumptions behind digital ownership are changing. AI is transforming how we interact with technology. Quantum computing challenges the cryptography we rely on.
+AI is changing the landscape of mathematics, cryptography and digital security. The assumptions we rely on today may not hold tomorrow.
 
-Our team of cryptographers, researchers and engineers is dedicated entirely to understanding these changes, anticipating emerging threats and turning research into working software.
+Our team of cryptographers, researchers and engineers is dedicated entirely to preserving self-custody. From fundamental research and cryptographic engineering to smart accounts and user experience.
 
 **That’s all we do.**
 
