@@ -2,11 +2,13 @@
 
 ## We have one job.
 
-**Keep you in control of your Ethereum account in the age of AI and quantum computing.**
+**Make sure what’s yours stays yours.**
 
-Even when an AI agent prepares a transaction, you should decide what it’s allowed to do. As Ethereum moves toward post-quantum signatures, we want that decision to stay yours.
+The assumptions behind digital ownership are changing. AI is transforming how we interact with technology. Quantum computing challenges the cryptography we rely on.
 
-Our cryptographers, researchers and engineers focus on how Ethereum accounts authorize transactions. We track proposed standards, implement signature schemes in the browser and test how much gas it takes to verify them on-chain.
+Our team of cryptographers, researchers and engineers is dedicated entirely to understanding these changes, anticipating emerging threats and turning research into working software.
+
+**That’s all we do.**
 
 **[Wallet client](https://github.com/qsmartwallet/qsmartwallet-client)** · **[Smart contracts](https://github.com/qsmartwallet/qsmartwallet-contracts)** · [@qsmartwallet on X](https://x.com/qsmartwallet)
 
